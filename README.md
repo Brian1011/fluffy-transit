@@ -21,12 +21,41 @@ Has a simple user model with name, email, and password.
 - User registration
 - User login
 - User logout
+- User profile (GET /api/v1/user)
 
-Endpoints:
-- POST /signup
-- POST /login
-- POST /logout
-- GET /me
+## Endpoints:
+### POST /signup
+  - Creates a new user
+  - Request body:
+  ```json
+   {
+    "user": {
+        "email": "test@test.com",
+        "password": "123456"
+        "name": "John Doe"
+    }
+  }
+  ```
+### POST /login
+  - Logs in a user
+  - Request body:
+  ```json
+  {
+    "user": {
+        "email": "test@test.com",
+        "password": "123456"
+    }
+  }
+  ```
+### POST /logout
+  - Logs out a user
+  - No request body required
+  - Add bearer token to the Authorization header
+
+### GET /api/v1/user
+  - Returns the current user
+  - No request body required
+  - Add bearer token to the Authorization header
 
 ## Setup
 
