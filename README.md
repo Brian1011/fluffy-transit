@@ -1,24 +1,37 @@
 # README
 
-This README would normally document whatever steps are necessary to get the
-application up and running.
+This is a Rails API-only application that provides a backend for the Fluffy Transit mobile app.
 
-Things you may want to cover:
+Its built with Rails 7 and Ruby 3.3.
 
-* Ruby version
+For learning purposes, it uses Devise for authentication and JWT for token-based authentication.
 
-* System dependencies
+It uses the following technologies:
 
-* Configuration
+- Rails 7
+- Ruby 3.3
+- Devise for authentication
+- JWT for token-based authentication
+- JSONAPI-Serializer for serializing the API responses
 
-* Database creation
+Has a simple user model with name, email, and password.
 
-* Database initialization
+## Features
 
-* How to run the test suite
+- User registration
+- User login
+- User logout
 
-* Services (job queues, cache servers, search engines, etc.)
+Endpoints:
+- POST /signup
+- POST /login
+- POST /logout
+- GET /me
 
-* Deployment instructions
+## Setup
 
-* ...
+1. Clone the repository
+2. Run `bundle install` to install the dependencies
+3. Run `rails db:create` to create the database
+4. Run `rails db:migrate` to run the migrations
+5. Run `rails s` to start the server
