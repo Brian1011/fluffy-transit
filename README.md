@@ -1,6 +1,7 @@
 # README
 
-This is a Rails API-only application that provides a backend for the Fluffy Transit mobile app.
+This is a Rails API-only application that provides a backend endpoints for authentication and user management.
+Its based on the tutorial from [Rails 7: API-only app with Devise and JWT for authentication](https://sdrmike.medium.com/rails-7-api-only-app-with-devise-and-jwt-for-authentication-1397211fb97c).
 
 Its built with Rails 7 and Ruby 3.3.
 
